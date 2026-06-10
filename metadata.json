@@ -1,0 +1,6 @@
+{
+  "name": "人間対魚シューティングゲーム",
+  "description": "人間のダイバー（潜水員）か海の王国の魚から選択して戦う、ユニークな海中シューティングゲームです。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
